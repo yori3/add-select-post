@@ -1,0 +1,35 @@
+.wp-block-add-select-post-add-select-post {
+	display: block;
+	text-decoration: none;
+	color: inherit;
+
+	.my-block-relatedPostCard {
+		display: flex;
+		gap: 1rem;
+
+		&__thumb {
+			flex-shrink: 0;
+			width: 120px;
+
+			img {
+				width: 100%;
+				height: auto;
+				object-fit: cover;
+			}
+		}
+
+		&__content {
+			flex: 1;
+		}
+
+		&__title {
+			margin: 0 0 0.5rem;
+			font-size: 1rem;
+		}
+
+		&__excerpt {
+			margin: 0;
+			font-size: 0.875rem;
+		}
+	}
+}
